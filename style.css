@@ -19,6 +19,6 @@ header{position:sticky;top:0;background:#123c35;color:#fff;z-index:50;box-shadow
 .product{background:#fff;border-radius:20px;padding:22px;margin:26px 0;box-shadow:0 8px 24px rgba(18,60,53,.08)}
 .product img{border-radius:16px;aspect-ratio:16/8;object-fit:cover;width:100%}
 .buy{display:inline-block;background:#ff9900;color:#111;padding:12px 22px;border-radius:999px;font-family:Arial;font-weight:800;margin-top:10px}
-.disc{background:#fef3c7;border-radius:12px;padding:14px 18px;font-size:14px;font-family:Arial}
+table{width:100%;border-collapse:collapse;background:#fff;margin:20px 0;font-family:Arial;font-size:15px}th,td{border:1px solid #e7ddd0;padding:10px;text-align:left}th{background:#123c35;color:#fff}.disc{background:#fef3c7;border-radius:12px;padding:14px 18px;font-size:14px;font-family:Arial}
 footer{background:#123c35;color:#d1fae5;padding:40px 20px;text-align:center}footer a{color:#fbbf24}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.hero h1{font-size:38px}.menu{display:none}.wrap h1{font-size:32px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero h1{font-size:38px}.wrap h1{font-size:32px}.burger{display:block!important}.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#123c35;flex-direction:column;padding:16px 20px;gap:14px}.menu.open{display:flex}.drop>div{position:static;box-shadow:none;background:#1a4d44}.drop div a{color:#e7fff8}} .burger{display:none;background:none;border:0;color:#fff;font-size:28px;margin-left:auto;cursor:pointer}
